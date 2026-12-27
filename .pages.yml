@@ -1,0 +1,23 @@
+media:
+  input: /
+  output: /
+
+content:
+  - name: site
+    label: اطلاعات سایت
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: phone
+        label: شماره تماس
+        type: string
+      - name: coverage
+        label: محدوده خدمات
+        type: string
+      - name: working_days
+        label: روزهای فعالیت
+        type: string
+      - name: services
+        label: خدمات
+        type: string
