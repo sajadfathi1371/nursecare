@@ -1,7 +1,7 @@
 media:
-  input: /
-  output: /
-  extensions: [jpg, jpeg, png, webp, svg, pdf]
+  input: assets
+  output: /assets
+  extensions: [jpg, jpeg, png, webp, svg, pdf, txt]
   maxsize: 5MB
 
 content:
