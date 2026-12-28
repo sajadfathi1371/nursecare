@@ -1,23 +1,148 @@
 media:
   input: /
   output: /
+  extensions: [jpg, jpeg, png, webp, svg, pdf]
+  maxsize: 5MB
 
 content:
   - name: site
-    label: اطلاعات سایت
+    label: مدیریت کامل سایت
     type: file
     path: data/site.json
     format: json
     fields:
+      - name: pageTitle
+        label: عنوان سایت و عنوان گوگل
+        type: string
+      - name: metaDescription
+        label: توضیحات سایت برای گوگل
+        type: text
+      - name: heroTitle
+        label: تیتر اصلی صفحه
+        type: string
+      - name: heroDescription
+        label: متن معرفی صفحه اصلی
+        type: text
+      - name: callButtonLabel
+        label: متن دکمه تماس
+        type: string
       - name: phone
         label: شماره تماس
         type: string
-      - name: coverage
-        label: محدوده خدمات
+      - name: trustItems
+        label: عبارت‌های کوتاه کنار معرفی
         type: string
-      - name: working_days
-        label: روزهای فعالیت
+        list: true
+      - name: logo
+        label: لوگوی سایت
+        type: image
+      - name: nursePhoto
+        label: عکس پرستار صفحه اصلی
+        type: image
+      - name: servicesTitle
+        label: عنوان بخش خدمات
         type: string
+      - name: servicesIntro
+        label: توضیح بخش خدمات
+        type: text
       - name: services
-        label: خدمات
+        label: فهرست خدمات (افزودن، حذف و جابه‌جایی)
         type: string
+        list: true
+      - name: aboutTitle
+        label: عنوان درباره ما
+        type: string
+      - name: aboutText
+        label: متن درباره ما
+        type: text
+      - name: educationTitle
+        label: عنوان مطالب آموزشی
+        type: string
+      - name: educationIntro
+        label: توضیح مطالب آموزشی
+        type: text
+      - name: articles
+        label: مطالب آموزشی (افزودن، حذف و جابه‌جایی)
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: عنوان مطلب
+            type: string
+          - name: summary
+            label: توضیح مطلب
+            type: text
+          - name: linkLabel
+            label: متن لینک منبع
+            type: string
+          - name: url
+            label: نشانی منبع
+            type: string
+      - name: downloadsTitle
+        label: عنوان فایل‌های دانلودی
+        type: string
+      - name: downloadsIntro
+        label: توضیح فایل‌های دانلودی
+        type: text
+      - name: downloads
+        label: فایل‌های دانلودی (افزودن، حذف و جابه‌جایی)
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: عنوان دکمه دانلود
+            type: string
+          - name: filename
+            label: نام فایل هنگام دانلود
+            type: string
+          - name: url
+            label: مسیر فایل در سایت
+            type: file
+      - name: footerText
+        label: متن پایین سایت
+        type: string
+      - name: footerBrand
+        label: نام و نشانی سایت در پایین صفحه
+        type: string
+      - name: colors
+        label: رنگ‌های سایت
+        type: object
+        fields:
+          - name: primary
+            label: رنگ اصلی
+            type: color
+          - name: accent
+            label: رنگ مکمل
+            type: color
+          - name: text
+            label: رنگ نوشته‌ها
+            type: color
+          - name: muted
+            label: رنگ متن فرعی
+            type: color
+          - name: surface
+            label: رنگ پس‌زمینه بخش‌ها
+            type: color
+          - name: line
+            label: رنگ حاشیه‌ها
+            type: color
+      - name: visibility
+        label: نمایش یا پنهان‌کردن بخش‌ها
+        type: object
+        fields:
+          - name: services
+            label: نمایش خدمات
+            type: boolean
+          - name: about
+            label: نمایش درباره ما
+            type: boolean
+          - name: education
+            label: نمایش مطالب آموزشی
+            type: boolean
+          - name: downloads
+            label: نمایش فایل‌های دانلودی
+            type: boolean
+
+settings:
+  content:
+    merge: true
