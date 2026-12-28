@@ -1,0 +1,154 @@
+media:
+  input: .
+  output: /
+  categories: [image]
+  extensions: [png, jpg, jpeg, webp]
+  rename: safe
+
+content:
+  - name: site
+    label: مدیریت کامل سایت
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: brandName
+        label: نام برند
+        type: string
+      - name: brandSubtitle
+        label: عنوان برند
+        type: string
+      - name: phone
+        label: شماره تماس برای لینک تماس
+        type: string
+      - name: phoneDisplay
+        label: شماره تماس نمایشی
+        type: string
+      - name: website
+        label: آدرس سایت
+        type: string
+      - name: logo
+        label: لوگو
+        type: image
+      - name: heroImage
+        label: عکس پرستار
+        type: image
+      - name: heroImageAlt
+        label: توضیح عکس پرستار
+        type: string
+      - name: coverage
+        label: محدوده خدمات
+        type: string
+      - name: workingDays
+        label: روزهای فعالیت
+        type: string
+      - name: responseText
+        label: توضیح پاسخ‌گویی
+        type: string
+      - name: heroTitle
+        label: تیتر اصلی صفحه
+        type: string
+      - name: heroLead
+        label: متن معرفی صفحه اصلی
+        type: text
+      - name: heroButton
+        label: متن دکمه تماس
+        type: string
+      - name: servicesTitle
+        label: عنوان بخش خدمات
+        type: string
+      - name: servicesIntro
+        label: توضیح بخش خدمات
+        type: text
+      - name: services
+        label: فهرست خدمات (قابل افزودن و حذف)
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: نماد
+            type: string
+          - name: title
+            label: نام خدمت
+            type: string
+      - name: aboutTitle
+        label: عنوان درباره ما
+        type: string
+      - name: aboutText
+        label: متن درباره ما
+        type: text
+      - name: educationTitle
+        label: عنوان مطالب آموزشی
+        type: string
+      - name: educationIntro
+        label: معرفی مطالب آموزشی
+        type: text
+      - name: articles
+        label: مطالب آموزشی (قابل افزودن و حذف)
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: عنوان مطلب
+            type: string
+          - name: summary
+            label: توضیح مطلب
+            type: text
+          - name: url
+            label: لینک منبع
+            type: string
+          - name: linkLabel
+            label: متن لینک
+            type: string
+      - name: downloadsTitle
+        label: عنوان فایل‌های دانلودی
+        type: string
+      - name: downloadsIntro
+        label: توضیح فایل‌های دانلودی
+        type: text
+      - name: downloadBloodPressure
+        label: عنوان دانلود فشارخون
+        type: string
+      - name: downloadHandHygiene
+        label: عنوان دانلود بهداشت دست
+        type: string
+      - name: downloadWoundCare
+        label: عنوان دانلود مراقبت زخم
+        type: string
+      - name: noticeText
+        label: توضیح حقوقی مطالب آموزشی
+        type: text
+      - name: contactTitle
+        label: متن بخش تماس
+        type: string
+      - name: footerText
+        label: متن پایین سایت
+        type: string
+      - name: primaryColor
+        label: رنگ اصلی
+        type: color
+      - name: secondaryColor
+        label: رنگ مکمل
+        type: color
+      - name: inkColor
+        label: رنگ نوشته‌ها
+        type: color
+      - name: paleColor
+        label: رنگ پس‌زمینه بخش‌ها
+        type: color
+      - name: showServices
+        label: نمایش بخش خدمات
+        type: boolean
+      - name: showAbout
+        label: نمایش بخش درباره ما
+        type: boolean
+      - name: showEducation
+        label: نمایش بخش مطالب آموزشی
+        type: boolean
+      - name: showDownloads
+        label: نمایش فایل‌های دانلودی
+        type: boolean
+
+settings:
+  content:
+    merge: true
