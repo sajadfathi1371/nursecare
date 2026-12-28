@@ -1,11 +1,15 @@
 {
   "pageTitle": "خدمات پرستاری جان‌بخش | خدمات پرستاری در منزل تهران",
   "metaDescription": "خدمات پرستاری جان‌بخش در منزل در سراسر تهران، همه‌روزه با هماهنگی تلفنی.",
-  "heroTitle": "خدمات پرستاری در منزل در تهران",
+  "heroTitle": "خدمات پرستاری جان‌بخش در منزل تهران",
   "heroDescription": "ارائه خدمات پرستاری در منزل توسط پرستاران حرفه‌ای و باتجربه، با هماهنگی تلفنی در سراسر تهران.",
   "callButtonLabel": "تماس و هماهنگی:",
   "phone": "09362539363",
-  "trustItems": ["پوشش سراسر تهران", "همه‌روزه با هماهنگی", "پاسخ‌گویی تلفنی"],
+  "trustItems": [
+    "پوشش سراسر تهران",
+    "همه‌روزه با هماهنگی",
+    "پاسخ‌گویی تلفنی"
+  ],
   "logo": "/assets/logo-janbakhsh.webp",
   "nursePhoto": "/assets/nurse-approved.webp",
   "servicesTitle": "خدمات پرستاری",
@@ -51,9 +55,21 @@
   "downloadsTitle": "فایل‌های آموزشی قابل دانلود",
   "downloadsIntro": "سه برگه آموزشی کوتاه برای مطالعه و نگهداری در تلفن همراه.",
   "downloads": [
-    {"label": "دانلود فشارخون", "filename": "راهنمای-فشارخون-جان‌بخش.txt", "url": "/assets/downloads/guide-blood-pressure.txt"},
-    {"label": "دانلود بهداشت دست", "filename": "راهنمای-بهداشت-دست-جان‌بخش.txt", "url": "/assets/downloads/guide-hand-hygiene.txt"},
-    {"label": "دانلود مراقبت زخم", "filename": "راهنمای-مراقبت-زخم-جان‌بخش.txt", "url": "/assets/downloads/guide-wound-care.txt"}
+    {
+      "label": "دانلود فشارخون",
+      "filename": "راهنمای-فشارخون-جان‌بخش.txt",
+      "url": "/assets/downloads/guide-blood-pressure.txt"
+    },
+    {
+      "label": "دانلود بهداشت دست",
+      "filename": "راهنمای-بهداشت-دست-جان‌بخش.txt",
+      "url": "/assets/downloads/guide-hand-hygiene.txt"
+    },
+    {
+      "label": "دانلود مراقبت زخم",
+      "filename": "راهنمای-مراقبت-زخم-جان‌بخش.txt",
+      "url": "/assets/downloads/guide-wound-care.txt"
+    }
   ],
   "footerText": "برای دریافت اطلاعات و هماهنگی با ما تماس بگیرید",
   "footerBrand": "خدمات پرستاری جان‌بخش | janbakhshcare.ir",
